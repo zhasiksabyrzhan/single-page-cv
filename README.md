@@ -54,6 +54,7 @@ single-page-cv/
 │
 ├── index.html
 ├── favicon.ico
+├── og-image.png
 └── README.md
 ```
 
